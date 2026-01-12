@@ -1,0 +1,7 @@
+pub proc efi_main -> void
+{
+    loop {
+        @ cli ;
+        @ hlt ;
+    }
+}
