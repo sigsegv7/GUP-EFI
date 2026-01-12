@@ -1,3 +1,11 @@
+struct EfiTableHdr {
+    u64 signature;
+    u32 revision;
+    u32 header_size;
+    u32 crc32;
+    u32 reserved;
+}
+
 pub proc efi_main -> void
 {
     loop {
